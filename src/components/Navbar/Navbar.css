@@ -1,0 +1,13 @@
+
+a.active {
+  border-bottom: 2px solid purple;
+}
+
+a.noactive {
+  border-bottom: none;
+}
+#logo.active
+{
+   border-bottom: 0px solid purple;
+
+}

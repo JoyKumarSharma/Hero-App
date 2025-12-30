@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/m5p8W0z/alarm-clock.png",
+    "title": "SmPlan:ToDo List With Reminder",
+    "downloads": "8M",
+    "ratingAvg": 4.9
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/vH9xH3n/forest.png",
+    "title": "Forest: Focus For Productivity",
+    "downloads": "9M",
+    "ratingAvg": 4.8
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/8N4N3kX/notion.png",
+    "title": "Notion - Notes & Projects",
+    "downloads": "10M",
+    "ratingAvg": 4.6
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/r3Yy9Yp/trello.png",
+    "title": "Trello: Manage Team Tasks",
+    "downloads": "5M",
+    "ratingAvg": 4.5
+  },
+  {
+    "id": 5,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Canva_logo_2021.svg",
+    "title": "Canva Design",
+    "downloads": "100M",
+    "ratingAvg": 4.7
+  },
+  {
+    "id": 6,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Slack_icon_2019.svg/2048px-Slack_icon_2019.svg.png",
+    "title": "Slack",
+    "downloads": "10M",
+    "ratingAvg": 4.0
+  },
+  {
+    "id": 7,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Logo_of_YouTube_%282015-2017%29.svg",
+    "title": "YouTube Player",
+    "downloads": "1B",
+    "ratingAvg": 4.3
+  },
+  {
+    "id": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/2048px-2021_Facebook_icon.svg.png",
+    "title": "Facebook Lite",
+    "downloads": "1B",
+    "ratingAvg": 4.1
+  }
+]
