@@ -1,282 +1,365 @@
 [
-  {
+    {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
     "id": 1,
-    "image": "https://i.ibb.co.com/m5p8W0z/alarm-clock.png",
-    "title": "SmPlan: ToDo List & Reminder",
-    "companyName": "productive.io",
-    "description": "A comprehensive task management app designed to help you organize your daily life with smart reminders and Pomodoro timers.",
-    "size": 291,
-    "reviews": 54000,
-    "ratingAvg": 4.9,
-    "downloads": "8M",
-    "ratings": [
-      { "name": "5 star", "count": 12000 }, { "name": "4 star", "count": 6500 }, { "name": "3 star", "count": 2800 }, { "name": "2 star", "count": 1900 }, { "name": "1 star", "count": 950 }
-    ]
-  },
-  {
-    "id": 2,
-    "image": "https://i.ibb.co.com/vH9xH3n/forest.png",
-    "title": "Forest: Focus For Productivity",
-    "companyName": "seekrtech.com",
-    "description": "Stay focused by planting a virtual tree. If you leave the app, your tree withers. Build your own forest while working.",
-    "size": 158,
-    "reviews": 90000,
-    "ratingAvg": 4.8,
-    "downloads": "9M",
-    "ratings": [
-      { "name": "5 star", "count": 15000 }, { "name": "4 star", "count": 5000 }, { "name": "3 star", "count": 2000 }, { "name": "2 star", "count": 1000 }, { "name": "1 star", "count": 500 }
-    ]
-  },
-  {
-    "id": 3,
-    "image": "https://i.ibb.co.com/8N4N3kX/notion.png",
-    "title": "Notion: Notes & Workspaces",
-    "companyName": "notion.so",
-    "description": "The all-in-one workspace for your notes, tasks, wikis, and databases. Highly customizable for teams and individuals.",
-    "size": 52,
-    "reviews": 120000,
-    "ratingAvg": 4.6,
-    "downloads": "10M",
-    "ratings": [
-      { "name": "5 star", "count": 20000 }, { "name": "4 star", "count": 8000 }, { "name": "3 star", "count": 3000 }, { "name": "2 star", "count": 1000 }, { "name": "1 star", "count": 400 }
-    ]
-  },
-  {
-    "id": 4,
-    "image": "https://i.ibb.co.com/r3Yy9Yp/trello.png",
-    "title": "Trello: Team Projects",
-    "companyName": "atlassian.com",
-    "description": "Visual project management using boards, lists, and cards. Best for agile teams and personal organization.",
-    "size": 45,
-    "reviews": 85000,
-    "ratingAvg": 4.5,
-    "downloads": "5M",
-    "ratings": [
-      { "name": "5 star", "count": 10000 }, { "name": "4 star", "count": 4000 }, { "name": "3 star", "count": 1500 }, { "name": "2 star", "count": 500 }, { "name": "1 star", "count": 200 }
-    ]
-  },
-  {
-    "id": 5,
-    "image": "https://i.ibb.co/33Zz7H1/slack.png",
-    "title": "Slack: Business Messaging",
-    "companyName": "slack.com",
-    "description": "Connect your team with real-time messaging, file sharing, and app integrations in one place.",
-    "size": 88,
-    "reviews": 75000,
-    "ratingAvg": 4.4,
-    "downloads": "12M",
-    "ratings": [
-      { "name": "5 star", "count": 9000 }, { "name": "4 star", "count": 3000 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 400 }, { "name": "1 star", "count": 100 }
-    ]
-  },
-  {
-    "id": 6,
-    "image": "https://i.ibb.co/L5k6YvW/canva.png",
-    "title": "Canva: Graphic Design",
-    "companyName": "canva.com",
-    "description": "Create stunning logos, social media posts, and presentations with thousands of professional templates.",
-    "size": 62,
-    "reviews": 300000,
-    "ratingAvg": 4.8,
-    "downloads": "50M",
-    "ratings": [
-      { "name": "5 star", "count": 50000 }, { "name": "4 star", "count": 10000 }, { "name": "3 star", "count": 5000 }, { "name": "2 star", "count": 2000 }, { "name": "1 star", "count": 500 }
-    ]
-  },
-  {
-    "id": 7,
-    "image": "https://i.ibb.co/YyYy9Yp/habitify.png",
-    "title": "Habitify: Habit Tracker",
-    "companyName": "habitify.me",
-    "description": "Build good habits and stay on track with streaks and detailed progress charts.",
-    "size": 35,
-    "reviews": 42000,
-    "ratingAvg": 4.7,
-    "downloads": "2M",
-    "ratings": [
-      { "name": "5 star", "count": 8000 }, { "name": "4 star", "count": 2000 }, { "name": "3 star", "count": 500 }, { "name": "2 star", "count": 200 }, { "name": "1 star", "count": 50 }
-    ]
-  },
-  {
-    "id": 8,
-    "image": "https://i.ibb.co/r3Yy9Yp/zoom.png",
-    "title": "Zoom: Video Meetings",
-    "companyName": "zoom.us",
-    "description": "Connect with anyone anywhere with HD video conferencing and real-time screen sharing.",
-    "size": 110,
-    "reviews": 250000,
-    "ratingAvg": 4.3,
-    "downloads": "100M",
-    "ratings": [
-      { "name": "5 star", "count": 30000 }, { "name": "4 star", "count": 15000 }, { "name": "3 star", "count": 5000 }, { "name": "2 star", "count": 3000 }, { "name": "1 star", "count": 1000 }
-    ]
-  },
-  {
-    "id": 9,
-    "image": "https://i.ibb.co/L5k6YvW/evernote.png",
-    "title": "Evernote: Note Taker",
-    "companyName": "evernote.com",
-    "description": "Capture ideas when inspiration strikes. Bring your notes, to-dos, and schedule together to tame life’s distractions.",
-    "size": 48,
-    "reviews": 110000,
-    "ratingAvg": 4.5,
-    "downloads": "15M",
-    "ratings": [
-      { "name": "5 star", "count": 12000 }, { "name": "4 star", "count": 4000 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 500 }, { "name": "1 star", "count": 200 }
-    ]
-  },
-  {
-    "id": 10,
-    "image": "https://i.ibb.co/YyYy9Yp/grammarly.png",
-    "title": "Grammarly: Writing Tool",
-    "companyName": "grammarly.com",
-    "description": "Ensure your writing is clear, effective, and mistake-free with AI-powered writing assistant.",
-    "size": 30,
-    "reviews": 88000,
-    "ratingAvg": 4.7,
-    "downloads": "10M",
-    "ratings": [
-      { "name": "5 star", "count": 15000 }, { "name": "4 star", "count": 3000 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 200 }, { "name": "1 star", "count": 100 }
-    ]
-  },
-  {
-    "id": 11,
-    "image": "https://i.ibb.co/33Zz7H1/duolingo.png",
-    "title": "Duolingo: Language Learner",
-    "companyName": "duolingo.com",
-    "description": "Learn a new language for free with bite-sized lessons that feel like a game.",
-    "size": 40,
-    "reviews": 500000,
-    "ratingAvg": 4.9,
-    "downloads": "100M",
-    "ratings": [
-      { "name": "5 star", "count": 100000 }, { "name": "4 star", "count": 10000 }, { "name": "3 star", "count": 5000 }, { "name": "2 star", "count": 1000 }, { "name": "1 star", "count": 500 }
-    ]
-  },
-  {
-    "id": 12,
-    "image": "https://i.ibb.co/L5k6YvW/pocket.png",
-    "title": "Pocket: Save Stories",
-    "companyName": "getpocket.com",
-    "description": "The place to absorb great content. Save articles, videos, and stories from any publication, page, or app.",
-    "size": 25,
-    "reviews": 65000,
-    "ratingAvg": 4.6,
-    "downloads": "10M",
-    "ratings": [
-      { "name": "5 star", "count": 9000 }, { "name": "4 star", "count": 2500 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 300 }, { "name": "1 star", "count": 100 }
-    ]
-  },
-  {
-    "id": 13,
-    "image": "https://i.ibb.co/YyYy9Yp/pomodoro.png",
-    "title": "Focus Plant: Study Timer",
-    "companyName": "shikudo.com",
-    "description": "A gamified pomodoro timer that helps you grow plants while you stay focused on your studies.",
-    "size": 120,
-    "reviews": 35000,
-    "ratingAvg": 4.8,
-    "downloads": "1M",
-    "ratings": [
-      { "name": "5 star", "count": 7000 }, { "name": "4 star", "count": 2000 }, { "name": "3 star", "count": 500 }, { "name": "2 star", "count": 200 }, { "name": "1 star", "count": 50 }
-    ]
-  },
-  {
-    "id": 14,
-    "image": "https://i.ibb.co/33Zz7H1/todoist.png",
-    "title": "Todoist: To-Do List",
-    "companyName": "doist.com",
-    "description": "Regain control and focus with Todoist, the world's #1 task manager and to-do list app.",
-    "size": 38,
-    "reviews": 95000,
-    "ratingAvg": 4.7,
-    "downloads": "25M",
-    "ratings": [
-      { "name": "5 star", "count": 15000 }, { "name": "4 star", "count": 3500 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 400 }, { "name": "1 star", "count": 100 }
-    ]
-  },
-  {
-    "id": 15,
-    "image": "https://i.ibb.co/L5k6YvW/calm.png",
-    "title": "Calm: Sleep & Meditate",
-    "companyName": "calm.com",
-    "description": "Calm is the #1 app for Sleep, Meditation and Relaxation. Manage stress and balance your moods.",
+    "description": "Fast, simple, and secure messaging and calling for free.",
     "size": 95,
-    "reviews": 150000,
-    "ratingAvg": 4.8,
-    "downloads": "10M",
+    "reviews": 170000000,
+    "ratingAvg": 4.3,
+    "downloads": "12.3B",
     "ratings": [
-      { "name": "5 star", "count": 25000 }, { "name": "4 star", "count": 5000 }, { "name": "3 star", "count": 1500 }, { "name": "2 star", "count": 500 }, { "name": "1 star", "count": 200 }
+      { "name": "1 star", "count": 8000000 },
+      { "name": "2 star", "count": 9000000 },
+      { "name": "3 star", "count": 16000000 },
+      { "name": "4 star", "count": 42000000 },
+      { "name": "5 star", "count": 95000000 }
     ]
   },
   {
-    "id": 16,
-    "image": "https://i.ibb.co/YyYy9Yp/headspace.png",
-    "title": "Headspace: Meditation",
-    "companyName": "headspace.com",
-    "description": "Learn the life-changing skills of meditation and mindfulness in just a few minutes a day.",
-    "size": 105,
-    "reviews": 130000,
-    "ratingAvg": 4.7,
-    "downloads": "10M",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 2,
+    "description": "Create, share, and connect with the world through photos and videos.",
+    "size": 120,
+    "reviews": 145000000,
+    "ratingAvg": 4.4,
+    "downloads": "17B",
     "ratings": [
-      { "name": "5 star", "count": 20000 }, { "name": "4 star", "count": 6000 }, { "name": "3 star", "count": 2000 }, { "name": "2 star", "count": 1000 }, { "name": "1 star", "count": 500 }
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 12000000 },
+      { "name": "3 star", "count": 18000000 },
+      { "name": "4 star", "count": 40000000 },
+      { "name": "5 star", "count": 85000000 }
     ]
   },
   {
-    "id": 17,
-    "image": "https://i.ibb.co/33Zz7H1/asana.png",
-    "title": "Asana: Team Work",
-    "companyName": "asana.com",
-    "description": "Stay organized and connected with your team. Plan projects and track tasks easily.",
-    "size": 55,
-    "reviews": 60000,
+    "image": "https://agilewarrior.wordpress.com/wp-content/uploads/2014/08/spotify-logo-primary-vertical-light-background-rgb.jpg",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 3,
+    "description": "Stream millions of songs and podcasts for free.",
+    "size": 80,
+    "reviews": 29000000,
     "ratingAvg": 4.5,
-    "downloads": "5M",
+    "downloads": "8.2B",
     "ratings": [
-      { "name": "5 star", "count": 8000 }, { "name": "4 star", "count": 3000 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 400 }, { "name": "1 star", "count": 100 }
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 1400000 },
+      { "name": "3 star", "count": 2600000 },
+      { "name": "4 star", "count": 7400000 },
+      { "name": "5 star", "count": 16400000 }
     ]
   },
   {
-    "id": 18,
-    "image": "https://i.ibb.co/L5k6YvW/ticktick.png",
-    "title": "TickTick: Tasks & Calendar",
-    "companyName": "ticktick.com",
-    "description": "Capture ideas and stay organized. TickTick is your to-do list, checklist, and calendar app.",
-    "size": 42,
-    "reviews": 70000,
-    "ratingAvg": 4.8,
-    "downloads": "5M",
-    "ratings": [
-      { "name": "5 star", "count": 12000 }, { "name": "4 star", "count": 2000 }, { "name": "3 star", "count": 500 }, { "name": "2 star", "count": 100 }, { "name": "1 star", "count": 50 }
-    ]
-  },
-  {
-    "id": 19,
-    "image": "https://i.ibb.co/YyYy9Yp/mimo.png",
-    "title": "Mimo: Learn Coding",
-    "companyName": "getmimo.com",
-    "description": "Learn to code in HTML, CSS, JavaScript, and more. Bite-sized lessons for busy people.",
+    "image": "https://yt3.googleusercontent.com/CvgBA1ypUZNxOjiCX0l1V2FbAm7oSDPZE4YkMvkpT_4iLXQ3IXWVtBgWnznHxgtcUoj50TXqZA=s900-c-k-c0x00ffffff-no-rj",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 4,
+    "description": "Watch TV shows, movies, and documentaries anytime, anywhere.",
     "size": 65,
-    "reviews": 85000,
-    "ratingAvg": 4.7,
-    "downloads": "5M",
+    "reviews": 15000000,
+    "ratingAvg": 4.5,
+    "downloads": "8.7B",
     "ratings": [
-      { "name": "5 star", "count": 14000 }, { "name": "4 star", "count": 3500 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 500 }, { "name": "1 star", "count": 200 }
+      { "name": "1 star", "count": 700000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1300000 },
+      { "name": "4 star", "count": 3800000 },
+      { "name": "5 star", "count": 8600000 }
     ]
   },
   {
-    "id": 20,
-    "image": "https://i.ibb.co/33Zz7H1/forest-v2.png",
-    "title": "Focus Keeper: Timer",
-    "companyName": "focuskeeper.com",
-    "description": "Keep your focus high and prevent burnout. Work with time, not against it.",
-    "size": 18,
-    "reviews": 55000,
-    "ratingAvg": 4.6,
-    "downloads": "2M",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Facebook_Logo.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 5,
+    "description": "Connect with friends, share updates, and join communities.",
+    "size": 90,
+    "reviews": 130000000,
+    "ratingAvg": 4.1,
+    "downloads": "5.5B",
     "ratings": [
-      { "name": "5 star", "count": 8000 }, { "name": "4 star", "count": 3000 }, { "name": "3 star", "count": 1000 }, { "name": "2 star", "count": 400 }, { "name": "1 star", "count": 100 }
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 11000000 },
+      { "name": "3 star", "count": 15000000 },
+      { "name": "4 star", "count": 35000000 },
+      { "name": "5 star", "count": 59000000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/YouTube_social_white_square_%282024%29.svg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 6,
+    "description": "Watch, upload, and share videos with the world.",
+    "size": 110,
+    "reviews": 150000000,
+    "ratingAvg": 4.5,
+    "downloads": "15B",
+    "ratings": [
+      { "name": "1 star", "count": 7000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 12000000 },
+      { "name": "4 star", "count": 40000000 },
+      { "name": "5 star", "count": 83000000 }
+    ]
+  },
+  
+  {
+    "image": "https://downloadr2.apkmirror.com/wp-content/uploads/2020/10/91/5f9b61e42640e.png",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 7,
+    "description": "Fast, secure, and smart email service from Google.",
+    "size": 30,
+    "reviews": 12000000,
+    "ratingAvg": 4.4,
+    "downloads": "8B",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 3500000 },
+      { "name": "5 star", "count": 7200000 }
+    ]
+  },
+  {
+    "image": "https://yt3.googleusercontent.com/ytc/AIdro_mZGy0ZLktn9NL_4__5MbK49kpYHU8YPkUgvvdpPxt3O6Q=s900-c-k-c0x00ffffff-no-rj",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "Navigate the world with real-time GPS, traffic, and transit info.",
+    "size": 100,
+    "reviews": 14000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 4200000 },
+      { "name": "5 star", "count": 6900000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/023/986/492/non_2x/tiktok-logo-tiktok-logo-transparent-tiktok-icon-transparent-free-free-png.png",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 9,
+    "description": "Create and discover short videos with music and fun effects.",
+    "size": 85,
+    "reviews": 95000000,
+    "ratingAvg": 4.6,
+    "downloads": "12B",
+    "ratings": [
+      { "name": "1 star", "count": 7000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 12000000 },
+      { "name": "4 star", "count": 38000000 },
+      { "name": "5 star", "count": 30000000 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTosRl3TMeSbCBeMIEftAPgYI7H5QtwH-MKNA&s",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 10,
+    "description": "Cloud-based instant messaging and file sharing service.",
+    "size": 75,
+    "reviews": 28000000,
+    "ratingAvg": 4.4,
+    "downloads": "4.8B",
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 8500000 },
+      { "name": "5 star", "count": 14800000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pinterest-logo.png",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 11,
+    "description": "Find and save ideas for cooking, fashion, home decor, and more.",
+    "size": 70,
+    "reviews": 19000000,
+    "ratingAvg": 4.6,
+    "downloads": "2.9B",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 4800000 },
+      { "name": "5 star", "count": 10400000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/2048px-LinkedIn_icon.svg.png",
+    "title": "LinkedIn",
+    "companyName": "LinkedIn Corporation",
+    "id": 12,
+    "description": "Build your professional network and advance your career.",
+    "size": 85,
+    "reviews": 16000000,
+    "ratingAvg": 4.3,
+    "downloads": "2.1B",
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 2300000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 7300000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/042/148/611/non_2x/new-twitter-x-logo-twitter-icon-x-social-media-icon-free-png.png",
+    "title": "X (Twitter)",
+    "companyName": "X Corp.",
+    "id": 13,
+    "description": "Share your thoughts and discover what’s happening in real time.",
+    "size": 60,
+    "reviews": 48000000,
+    "ratingAvg": 4.0,
+    "downloads": "6.3B",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 5500000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 12000000 },
+      { "name": "5 star", "count": 17500000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/023/986/533/non_2x/zoom-app-logo-zoom-app-logo-transparent-zoom-app-icon-transparent-free-free-png.png",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications, Inc.",
+    "id": 14,
+    "description": "Video meetings, chat, and collaboration in one platform.",
+    "size": 95,
+    "reviews": 26000000,
+    "ratingAvg": 4.5,
+    "downloads": "3.7B",
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 6000000 },
+      { "name": "5 star", "count": 16100000 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/discord-round-color-icon.png",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 15,
+    "description": "Chat, voice, and video communication for communities and gamers.",
+    "size": 85,
+    "reviews": 22000000,
+    "ratingAvg": 4.7,
+    "downloads": "2.8B",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 14700000 }
+    ]
+  },
+  {
+    "image": "https://png.pngtree.com/png-clipart/20190613/original/pngtree-snapchat-icon-png-image_3584850.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 16,
+    "description": "Share moments, watch stories, and chat with friends instantly.",
+    "size": 80,
+    "reviews": 42000000,
+    "ratingAvg": 4.2,
+    "downloads": "5.2B",
+    "ratings": [
+      { "name": "1 star", "count": 4000000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 13000000 },
+      { "name": "5 star", "count": 13000000 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNfIHkvrxC5af_53PURzHcmFa5S2vmnX_h0Q&s",
+    "title": "Prime Video",
+    "companyName": "Amazon Mobile LLC",
+    "id": 17,
+    "description": "Stream movies, TV shows, and exclusive Amazon Originals.",
+    "size": 90,
+    "reviews": 18000000,
+    "ratingAvg": 4.5,
+    "downloads": "3.2B",
+    "ratings": [
+      { "name": "1 star", "count": 700000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 4200000 },
+      { "name": "5 star", "count": 10700000 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/ZyWNGIfzUyoajtFcD7NhMksHEZh37f-MkHVGr5Yfefa-IX7yj9SMfI82Z7a2wpdKCA",
+    "title": "Google Photos",
+    "companyName": "Google LLC",
+    "id": 18,
+    "description": "Save and organize your photos and videos automatically.",
+    "size": 100,
+    "reviews": 17000000,
+    "ratingAvg": 4.6,
+    "downloads": "9B",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1300000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 10500000 }
+    ]
+  },
+  {
+    "image": "https://w7.pngwing.com/pngs/419/148/png-transparent-duolingo-logo-brand-logos-brands-in-colors-icon-thumbnail.png",
+    "title": "Duolingo",
+    "companyName": "Duolingo Inc.",
+    "id": 19,
+    "description": "Learn languages for free with fun lessons and games.",
+    "size": 60,
+    "reviews": 10000000,
+    "ratingAvg": 4.7,
+    "downloads": "1.9B",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2600000 },
+      { "name": "5 star", "count": 6500000 }
+    ]
+  },
+  {
+    "image": "https://w7.pngwing.com/pngs/938/794/png-transparent-logo-tv-united-states-brand-shazam-blue-text-trademark-thumbnail.png",
+    "title": "Shazam",
+    "companyName": "Apple Inc.",
+    "id": 20,
+    "description": "Identify songs playing around you in seconds.",
+    "size": 50,
+    "reviews": 8500000,
+    "ratingAvg": 4.8,
+    "downloads": "1.5B",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 5500000 }
     ]
   }
+  
+  
 ]

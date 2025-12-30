@@ -1,30 +1,54 @@
 import React, { useState } from 'react';
 import { useLoaderData } from 'react-router';
 import Card from '../Card/Card';
+import NoApp from '../../assets/App-Error.png'
 
 const Apps = () => {
-    const allApps = useLoaderData();
-    const [search, setSearch] = useState("");
+    const useData=useLoaderData();
+    
+    const[appList,setAppList]=useState(useData);
+    const handleSearch=(e)=>
+    {
+        
+        e.preventDefault();
+        
+        let searchResult = useData.filter(a => 
+            a.title.toLowerCase().startsWith(e.target.value.toLowerCase()));
+setAppList(searchResult)
 
-    const filteredApps = allApps.filter(app => 
-        app.title.toLowerCase().includes(search.toLowerCase())
-    );
+if(e.target.value=="")
+    setAppList(useData)
+
+    }
 
     return (
-        <div className="py-10 px-4">
-            <div className="flex flex-col items-center mb-10">
-                <input 
-                    type="text" 
-                    placeholder="Search Apps..." 
-                    className="input input-bordered w-full max-w-md rounded-full px-6"
-                    onChange={(e) => setSearch(e.target.value)}
-                />
-            </div>
-            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-[90%] mx-auto'>
-                {
-                    filteredApps.map(app => <Card key={app.id} app={app} />)
-                }
-            </div>
+        <div>
+           <div className='my-16'>
+            <h3 className='text-black text-3xl text-center font-bold'>Our All Application</h3>
+            <p className='text-lg text-gray-500 text-center'>Explore All Apps on the Market developed by us. We code for Millions</p>
+           </div>
+           <div className='flex justify-between text-black items-center mx-4 lg:mx-12'>
+            <p className='text-xl font-bold'>({appList.length}) Apps Found</p>
+             <input
+        type="text"
+        onChange={handleSearch}
+        name="search"
+        placeholder="🔍 Search apps..."
+        className=" px-3 py-1 text-lg  rounded-2xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400 shadow-sm transition-all duration-300"
+      />
+           </div>
+           <div className='w-[95%] my-16 mt-8 mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6'>
+            {
+                appList.length ?
+                
+                ( 
+                appList.map(app=><Card key={app.id} app={app}></Card> )
+                ):(<img src={NoApp} className='w-[550px] col-span-full mx-auto block'></img>)
+                
+            }
+           </div>
+
+           
         </div>
     );
 };

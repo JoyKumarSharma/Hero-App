@@ -1,38 +1,41 @@
 import React from 'react';
-import download from "../../assets/icon-downloads.png"
-import rating from "../../assets/icon-ratings.png"
+import downloadIcon from "../../assets/icon-downloads.png";
+import ratingIcon from "../../assets/icon-ratings.png";
 import { useNavigate } from 'react-router';
 
-const Card = ({app}) => {
-  const navigate=useNavigate();
-  const {title,image,downloads,ratingAvg,id}=app
+const Card = ({ app }) => {
+    const navigate = useNavigate();
+    const { title, image, downloads, ratingAvg, id } = app;
 
-  return (
-    <div onClick={()=>navigate(`/apps/${id}`)}>
-      <div className="card bg-gray-100 text-black border-1 border-black shadow-sm">
-        <figure>
-          <img
-            src={image}
-            alt={title} 
-            className='w-40 p-2 bg-gray-300 m-1 mt-3 rounded-2xl h-40 object-contain'
-          />
-        </figure>
-        <div className="card-body">
-          <h2 className="card-title text-2xl">{title}</h2>
-          <div className='flex items-center justify-between'>
-            <div className='flex font-bold items-center gap-1 p-1 px-2 rounded-lg bg-green-100 text-green-700'>
-              <img src={download} className='h-4' alt="" />
-              {downloads}
+    return (
+        <div 
+            onClick={() => navigate(`/apps/${id}`)}
+            className="group cursor-pointer"
+        >
+            <div className="card bg-white border border-gray-200 shadow-md hover:shadow-2xl transition-all duration-300 rounded-2xl overflow-hidden">
+                <figure className="bg-gray-50 p-6">
+                    <img
+                        src={image}
+                        alt={title}
+                        className='w-full h-40 object-contain group-hover:scale-110 transition-transform duration-300'
+                    />
+                </figure>
+                <div className="card-body p-5">
+                    <h2 className="card-title text-xl font-bold mb-3 line-clamp-1">{title}</h2>
+                    <div className='flex items-center justify-between mt-2'>
+                        <div className='flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 font-semibold text-sm'>
+                            <img src={downloadIcon} className='h-4 w-4' alt="downloads" />
+                            {downloads}
+                        </div>
+                        <div className='flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 text-amber-600 font-semibold text-sm'>
+                            <img src={ratingIcon} className='h-4 w-4' alt="ratings" />
+                            {ratingAvg}
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div className='flex items-center gap-1 p-1 px-2 rounded-lg bg-yellow-100 text-yellow-600 font-bold'>
-              <img src={rating} className='h-4' alt="" />
-              {ratingAvg}
-            </div>
-          </div>
         </div>
-      </div>
-    </div>
-  );
+    );
 };
 
 export default Card;
